@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: horus-circuitos
+    runtime: static
+    buildCommand: "true"
+    staticPublishPath: "."
+    autoDeployTrigger: commit
