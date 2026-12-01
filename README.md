@@ -2,6 +2,8 @@
 
 Simulador didático de circuitos elétricos em HTML, CSS e JavaScript. Monte circuitos arrastando componentes, conecte terminais com fios e acompanhe tensão, corrente e potência em tempo real. Com a queima ativada, componentes podem ser danificados por sobretensão, sobrecorrente ou excesso de potência.
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/Alosk04/horus-circuitos)
+
 ## Funcionalidades
 
 - Bancada com bateria, resistor, lâmpada, chave, fusível, amperímetro e voltímetro.
